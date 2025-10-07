@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://codescalers.github.io/www_kubecloud/sitemap.xml

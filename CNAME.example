@@ -1,0 +1,8 @@
+# Rename this file to CNAME (without .example) and add your custom domain
+# Example: docs.myceliumcloud.com
+# 
+# Then configure your DNS:
+# - Add a CNAME record pointing to: codescalers.github.io
+# - Or add A records pointing to GitHub Pages IPs
+# 
+# See: https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site

@@ -1,0 +1,36 @@
+# Site settings
+title: Mycelium Cloud
+description: Deploy and manage Kubernetes clusters on the decentralized ThreeFold Grid
+url: "https://codescalers.github.io"
+baseurl: "/www_kubecloud"
+
+# Build settings
+markdown: kramdown
+theme: jekyll-theme-cayman
+
+# Exclude from processing
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/
+
+# Navigation
+header_pages:
+  - getting-started.md
+  - kubernetes-concepts.md
+  - tutorial.md
+  - faq.md
+
+# Plugins
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# SEO
+author: CodeScalers
+social:
+  name: Mycelium Cloud
+  links:
+    - https://github.com/codescalers/kubecloud
